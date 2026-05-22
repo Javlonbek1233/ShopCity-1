@@ -1,0 +1,6 @@
+{
+  "name": "ShopCity",
+  "description": "Futuristic smart shopping mall exploration platform featuring interactive SVG maps, route navigation, server-side AI shopping assistant, live crowd analytics, AR indoor guide preview, and premium product discounts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
